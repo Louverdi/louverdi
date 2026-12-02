@@ -5,7 +5,7 @@
     "name": "Louverdi",
     "url": "https://louverdi.com/"
   },
-  "description": "Louverdi pour Claude : vos dossiers, leurs pièces et les listes de points Louverdi, dans votre propre Claude.",
+  "description": "Le connecteur Louverdi pour votre propre IA : vos dossiers, leurs pièces et les listes de points Louverdi.",
   "plugins": [
     {
       "name": "louverdi",
