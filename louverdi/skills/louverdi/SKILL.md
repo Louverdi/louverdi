@@ -40,7 +40,7 @@ Ne répondez jamais à sa place aux questions de consentement, et n'envoyez rien
 - `get_dossier` : un dossier par sa référence (EDV-…).
 - `list_pieces` puis `read_piece` : les pièces du dossier et leur texte.
 
-Les méthodes Louverdi sont servies à jour par le connecteur, jamais copiées ici : appelez `list_playbooks`, prenez celle qui correspond à la demande, puis `get_playbook` avec son `name`, et suivez-la. Aujourd'hui, par exemple :
+Louverdi publie des listes de points datées pour le professionnel (première lecture, pièces manquantes, chronologie, étapes du devis, convention d'honoraires). Quand il en demande une, `get_playbook` avec son `name` renvoie son texte à jour ; `list_playbooks` donne la liste du jour. Ce sont des documents pour lui : il décide de ce qu'il en reprend dans son brouillon. Aujourd'hui :
 
 | La demande | `name` |
 | --- | --- |
