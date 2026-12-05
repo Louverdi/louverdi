@@ -34,7 +34,7 @@ gives the link where they finish it. Never answer a consent question for them.
 - `list_my_dossiers`: their dossiers, where each one stands, and what is waiting on them.
 - `get_dossier_status`: one dossier by its reference (EDV-…).
 - `read_messages`: what we, our assistant and their professional wrote (`channel: "support"` for
-  their private line to us). Summarise faithfully.
+  their private line to us), each with its date and author, exactly as written.
 - `send_message`: write in the dossier in their name. Show them the text first and send only what
   they approved.
 - `add_documents`: attach more files they gave you to one of their dossiers.
