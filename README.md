@@ -10,8 +10,7 @@ le lui demandez.
 assistant de l'envoyer à Louverdi, et le dossier nous arrive. Si vous avez enregistré vos réponses
 de consentement sur Louverdi, il part directement ; sinon votre assistant prépare un brouillon que
 vous terminez sur Louverdi. Il suit ensuite vos dossiers, vous lit leurs messages et y écrit quand
-vous le lui demandez. S'il sait nous transmettre les fichiers joints à la conversation (ChatGPT le
-sait), l'original est joint au dossier en votre nom ; sinon il vous donne un lien, valable 24 heures, pour le déposer sur
+vous le lui demandez. S'il sait nous transmettre les fichiers joints à la conversation, l'original est joint au dossier en votre nom ; sinon il vous donne un lien, valable 24 heures, pour le déposer sur
 Louverdi.
 
 **Professionnels inscrits sur Louverdi.** Votre assistant lit vos dossiers et leurs pièces et, quand
@@ -122,7 +121,7 @@ acts in your name, only with what you already see on Louverdi, and only when you
 send it to Louverdi, and the case reaches us. If you have saved your consent answers on Louverdi, it
 goes straight out; otherwise your assistant prepares a draft that you finish on Louverdi. It then
 follows your cases, reads you their messages and writes in them when you ask it to. If it can pass us
-the files attached to the conversation (ChatGPT can), the original is attached to the case in your name; otherwise it gives
+the files attached to the conversation, the original is attached to the case in your name; otherwise it gives
 you a link, valid for 24 hours, to upload it on Louverdi.
 
 **Professionals registered on Louverdi.** Your assistant reads your cases and their documents and,

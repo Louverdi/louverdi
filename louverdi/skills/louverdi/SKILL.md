@@ -23,8 +23,8 @@ Quand la personne tape `/louverdi`, joint un document ou décrit sa situation et
    - `request_id` : un identifiant aléatoire créé une fois ; réutilisez-le si vous réessayez.
    - `urgency` ou `countries` : seulement si elle l'a dit.
    - `files` : seulement si votre plateforme sait passer un fichier à un outil ; sinon, laissez-le vide.
-3. Transmettez-lui le champ `message` de la réponse, avec ses liens. Ne le reformulez pas en promesse.
-4. Les originaux : la réponse contient `uploadUrl`, un lien valable 24 heures pour ce dossier seulement. Donnez-le-lui : elle y dépose les fichiers depuis son navigateur, sans se reconnecter, et ils partent dès qu'elle les dépose. Si une carte Louverdi s'affiche sous la réponse, elle peut aussi les y déposer sans quitter la conversation. Plus tard, `get_upload_link` donne un nouveau lien.
+3. La réponse contient un champ `message` écrit pour la personne, dans sa langue, avec ses liens.
+4. Les originaux : la réponse contient `uploadUrl`, un lien valable 24 heures pour ce dossier seulement. Elle y dépose les fichiers depuis son navigateur, sans se reconnecter, et ils partent dès qu'elle les dépose. Si une carte Louverdi s'affiche sous la réponse, elle peut aussi les y déposer sans quitter la conversation. Plus tard, `get_upload_link` donne un nouveau lien.
 
 Pour suivre ses dossiers : `list_my_dossiers`, puis `get_dossier_status` avec la référence.
 

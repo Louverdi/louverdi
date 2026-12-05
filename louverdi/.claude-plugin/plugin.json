@@ -1,7 +1,7 @@
 {
   "name": "louverdi",
   "displayName": "Louverdi",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Envoyez un dossier à Louverdi depuis Claude avec /louverdi, suivez vos dossiers ; et, pour les professionnels, lisez vos dossiers, leurs pièces et, quand vous les demandez, les listes de points Louverdi.",
   "author": {
     "name": "Louverdi",
