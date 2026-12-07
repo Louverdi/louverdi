@@ -22,7 +22,7 @@
         "displayName": "Louverdi",
         "shortDescription": "Send a legal matter, follow it",
         "longDescription": "Louverdi helps companies prepare a legal matter and receive quotes from independent professionals — lawyers, chartered accountants, tax advisers, notaries and business consultants. Louverdi is a service, not a law firm, and gives no legal advice: advice comes from the professional you choose.\n\nWith this app, a company can, from ChatGPT: send a new dossier in its own words, with what ChatGPT read in the documents it attached; list its dossiers and see where each one stands; read the conversation of a dossier and write in it. When you attach files in ChatGPT, they reach your dossier directly; otherwise ChatGPT gives you a secure link, valid for 24 hours, to upload the originals.\n\nEvery action runs as the signed-in person, with the permissions they approved on Louverdi's own « Allow » screen. ChatGPT never accepts a quote, never pays and never answers the consent questions: those stay on Louverdi. A dossier sent before the company has saved its consent answers is kept as a draft, with a link to finish it on Louverdi.",
-        "developerName": "[À compléter par Louverdi : le nom de l'organisation vérifiée chez OpenAI]",
+        "developerName": "LOUVERDI",
         "category": "Productivity",
         "capabilities": [
           "Send a dossier",
