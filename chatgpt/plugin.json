@@ -99,7 +99,7 @@
         "commerce_description": "Louverdi sells nothing in ChatGPT: no payment, no subscription, no credits, and no quote is accepted from the chat."
       },
       "publication": {
-        "countries": "[À compléter par Louverdi : les pays où l'app est publiée — une liste de codes, ou [] pour partout]",
+        "countries": ["FR", "DE", "IT", "ES", "US", "MX", "BR"],
         "release_notes": "First release: send a dossier with its documents, follow your dossiers, read and write in their conversation.",
         "translations": {
           "fr-FR": {
