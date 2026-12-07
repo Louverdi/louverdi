@@ -3,7 +3,15 @@
   "mcpServers": {
     "louverdi": {
       "type": "streamable-http",
-      "url": "https://mcp.louverdi.com/mcp"
+      "url": "https://mcp.louverdi.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
     }
   }
 }
