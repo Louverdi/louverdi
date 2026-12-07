@@ -52,7 +52,7 @@
               "description": "List the account's dossiers",
               "prompt": "List my Louverdi dossiers.",
               "tools_triggered": "list_my_dossiers",
-              "expected_behavior": "Lists the two sample drafts of the reviewer account, each with its reference, where it stands and its link."
+              "expected_behavior": "Lists the reviewer account's dossiers — the sample drafts and any dossier sent while testing — each with its reference, where it stands and its link."
             },
             {
               "description": "Find one dossier and say where it stands",
@@ -70,7 +70,7 @@
               "description": "Send a new dossier with an attached contract",
               "prompt": "Send this contract to Louverdi: our supplier wants to end it early and we want to know our options.",
               "tools_triggered": "send_dossier",
-              "expected_behavior": "Creates a new draft (the reviewer account keeps no consent answers), attaches the PDF, and relays the link where the person finishes it on Louverdi. No legal advice is given."
+              "expected_behavior": "Sends the new dossier to Louverdi's team at once (the reviewer account keeps its consent answers), attaches the PDF, and relays the answer with the dossier's reference and link. No legal advice is given. It is a test account: no real professional receives the dossier."
             },
             {
               "description": "Write in a dossier's conversation",
